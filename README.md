@@ -1,4 +1,8 @@
 # KeeneticRainmeterPlugin
+
+> [!IMPORTANT]
+> Development of KeeneticRainmeterPlugin has ended. Please use my project [RustDesktopWidgets](https://github.com/zenden2k/RustDesktopWidgets) instead.
+
 A speed graph for Keenetic routers, displayed directly on your Windows desktop. 
 
 ![KeeneticRainmeterPlugin screenshot](https://i.imgur.com/UhVCydL.png)
